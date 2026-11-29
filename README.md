@@ -20,7 +20,7 @@
 
 Small pizza delivery site made for a student assignment. Customers pick pizzas and place orders; staff screens show orders to the manager, the kitchen and the courier.
 
-Site language: Russian.
+Site language: English.
 
 ## Pages
 
