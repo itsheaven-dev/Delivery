@@ -1,2 +1,18 @@
-# Deliv
-An order from students who were given the task of creating a mini website for pizza delivery. Заказ от студентов, которым дали задание - сделать мини сайтик по доставкам пиццы.  
+# Pizza delivery
+
+Small pizza delivery site made for a student assignment.
+
+Live: https://itsheaven-dev.github.io/Delivery/
+
+## Pages
+
+- Customer side: menu, cart, profile, sign in and sign up
+- Staff side: manager, kitchen and courier screens, order page
+
+## Stack
+
+HTML, CSS
+
+## Run locally
+
+Static site, no build step. Open `index.html` in a browser.
